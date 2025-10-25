@@ -1,0 +1,23 @@
+{
+  "name": "king-token-miner",
+  "version": "1.0.0",
+  "description": "King Token Mining Script - Get tokens through Proof of Work",
+  "main": "mining.js",
+  "scripts": {
+    "mine": "node mining.js",
+    "start": "node mining.js"
+  },
+  "keywords": [
+    "blockchain",
+    "mining",
+    "ethereum",
+    "token",
+    "proof-of-work"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "web3": "^1.8.0"
+  }
+}
+
